@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --main:#3A6047;
+}
+@font-face{
+    font-family: "Dana";
+    src: url("../fonts/dana-medium.ttf") format("truetype");
+    font-family: "Dana-light";
+    src: url("../fonts/dana-light.ttf") format("truetype");
+}
+body{
+    font-family: "Dana";
+    background-color: #fafafa;
+    font-weight: 300;
+    position: relative;
+    
+}
+input[type="text"] ::placeholder{
+    font-family: "Dana";
+padding: 25px;
+}

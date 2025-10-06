@@ -1,0 +1,58 @@
+.loader-wrapper {
+position: fixed;
+inset: 0;
+ background: white;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ z-index: 9999;
+ transition: all 50ms;
+ 
+}
+.loader {
+ position: relative;
+ display: inline-block;
+ width: 150px;
+ height: 120px;
+             transition: all 500ms;
+
+}
+.loader img {
+ width: 150px;
+ height: auto;
+ display: block;
+ position: relative;
+ z-index: 1; /* بالاتر از after */
+            transition: all 500ms;
+}
+.loader::after {
+content: "";
+display: block;
+width: 100%;
+height: 1.7px;
+border-radius: 1px;
+background-color: #3A6047;
+position: absolute;
+left: 0;
+bottom: 34px;
+animation: logoline 2.5s;
+z-index: 5;
+box-shadow: 0 1px 2px rgba(0,0,0,0.7);
+animation:loaderafter 500ms ;
+            transform: translateX(0%);
+
+
+}
+@keyframes loaderafter{
+  0%{
+    transform: translateX(-50%);
+  }
+  50%{
+        transform: translateX(50%);
+
+  }
+  100%{
+            transform: translateX(0%);
+
+  }
+}

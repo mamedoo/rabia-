@@ -1,0 +1,1 @@
+// document.querySelector(" .off-image h2").innerText = "تخفیف های تابستانه رابیا";
